@@ -1,5 +1,5 @@
 # Speech to Text Converter
-This Python script converts speech to text using the SpeechRecognition library and SoundDevice library. It provides two main functionalities:
+This Python script will convert speech to text using the SpeechRecognition library and SoundDevice library. It provides two main functionalities:
 
 Recognizing speech from an existing audio file.
 Capturing audio from the microphone and converting it to text.
